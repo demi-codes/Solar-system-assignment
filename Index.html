@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Assignment</title>
+</head>
+<body>
+   <header>
+     <nav>
+       <img src="Images/duckdb-icon.svg" alt="our-logo" style="width:30px"> Duckdb
+     </nav>
+   </header>
+ 
+  <hr>
+ 
+  <main>
+    <section>
+      <h1 style="font-weight:bolder">Explore Our Solar System Through Data</h1>
+     <p style="color:grey;">Understand the planets not just by name but by measurable facts. From size and mass to density and gravity, this page breaks down the solar system in a clear, data-driven way</p><br>
+   <div class="hyper-links">
+     <a href="#stats" style="color:black":><strong>Explore the data</strong></a>
+      <a href="#form" style="color:black"><strong>Contact us</strong></a>
+   </div> 
+    </section>
+   <br><br><br>
+   
+   <!--This is the first section-->
+   
+   <hr>
+   <section class="intro">
+    <h2>How Planetary Data Helps Us Understand Space</h2>
+    <p>Planetary science goes beyond images. Comparing <strong>mass, diameter, gravity</strong> and <strong>density,</strong> we gain insight into how planets form, behave, and interact within the solar system.</p>
+
+    <video src="Videos/Video.mp4" controls autoplay muted loop poster="Images/Thumbnail.jpg" width="350px"></video>
+   </section>
+
+   <br><br><br>
+   <!--Second section begins here-->
+   <hr>
+   <br>
+   <section class="comparison">
+    <h2>Visualizing the Difference Between Planets</h2>
+    <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help highlight how vastly different terrestrial planets are from gas giants and ice giants.</p>
+  <figure>
+   <figcaption>Image showing the difference between planets</figcaption>
+  <img src="Images/Image2.jpg" alt="image of planets" style="width:300px; height:300px">
+  </figure>
+   </section>
+  <br><br>
+   <!--Third Section begins here-->
+   
+   <hr>
+   <br>
+   <section class="Stats" id="stats">
+    <h2>Planetary Facts at a Glance </h2>
+    <p>Below is a comparative table of major planets in our solar system. The date highlights key physical properties used by astronomers and researchers worldwide.</p>
+ <table border="1">
+     <caption>Data about the planets in our solar system (Planetary facts taken from Nosa)</caption>
+    
+     <tr>
+      <th colspan="2"></th>
+      <th>Name</th>
+      <th>Mass(10.24kg)</th>
+      <th>Diameter(km)</th>
+      <th>Density(kg/m³)</th>
+      <th>Gravity(m/s²)</th>
+     </tr>
+
+     <tr>
+      <td rowspan="4" colspan="2">Terrestrial Planets</td>
+      <td>Mercury</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+     </tr>
+
+     <tr>
+      <td>Venus</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+     </tr>
+
+     <tr>
+      <td>Earth</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+     </tr>
+
+    <tr>
+      <td>Mars</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+    </tr>
+
+    <tr>
+     <td rowspan="5">Jovian Planets</td>
+    </tr>
+
+    <tr>
+      <td rowspan="2">Gas Giants</td>
+      <td>Jupiter</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+    </tr>
+
+    <tr>
+      <td>Saturn</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+    </tr>
+
+  <tr>
+      <td rowspan="2">Ice Giants</td>
+      <td>Uranus</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+    </tr>
+
+    <tr>
+      <td>Neptune</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+    </tr>
+
+  <tr>
+      <td colspan="2">Dwarf Planets</td>
+      <td>Pluto</td>
+      <td>0.330</td>
+      <td>4,878</td>
+      <td>5427</td>
+      <td>3.7</td>
+  </tr>
+    </table>
+   </section>
+   
+   <br><br><br>
+   <hr>
+
+   <!--This is the fourth section-->
+   <section class="form" id="form">
+     <h2>Have Questions about Planetary Science?</h2>
+    <p style="color:#0c3365">Interested in learning more about space, astronomy or how planetary data is collected and analyzed? <br>Reach out and we'll get back to you.</p>
+
+    <form action="submit" method="post">
+    <p><label for="Name"><strong>Full Name*</strong></label></p>
+     <input type="text" name="" class="" id="" placeholder="Full Name" required style="height:25px; width:270px">
+
+     <p><label for="email"><strong>Email*</strong></label></p>
+     <input type="email" name="" class="" id="" placeholder="example@example.com" required style="height:25px; width:270px">
+
+     <p><label for="Name"><strong>City*</strong></label></p>
+     <select type="text" name="" class="" id="" placeholder="Choose City" required style="height:27px; width:270px">
+      <option>Choose City</option>
+      <option>Umuahia</option>
+      <option>Lagos</option>
+      <option>Owerri</option>
+      <option>Enugu</option>
+      <option>Abeokuta</option>
+     </select>
+
+     <p><label for="phone number"><strong>Phone Number*</strong></label></p>
+     <input type="Tel" name="" class="" id="" placeholder="Please enter a valid phone number" required maxlength="11" style="height:27px; width:270px"><br><br><br>
+
+     <label for="Message"><strong> Message:</strong></label><br>
+   <textarea name="" id="" style="height:25px; width:270px""></textarea><br>
+    </section>
+   <br><br><br>
+    <hr>
+   <br>
+   
+   <!--This is the fifth section-->
+    <section class="info-src">
+     <p><strong>How should we contact you?</strong></p>
+     <input type="radio" name="contact" class="" id="">
+     <label for=""><strong>Phone</strong></label>
+
+     <input type="radio" name="contact" class="" id="">
+     <label for=""><strong>Email</strong></label>
+
+     <input type="radio" name="contact" class="" id="">
+     <label for=""><strong>Both</strong></label>
+   
+
+      <p><strong>How did you hear about us?</strong></p>
+      <input type="checkbox" name="check" class="" id="">
+      <label for=""><strong>Friend</strong></label>
+
+      <input type="checkbox" name="check" class="" id="">
+      <label for=""><strong>TS Academy</strong></label>
+
+      <input type="checkbox" name="check" class="" id="">
+      <label for=""><strong>Other</strong></label>
+    
+      <br><br>
+    <button style="color:white; height:35px; width:200px; background-color: grey; border:none">Submit</button>
+    </section>
+   
+   <br>
+   <hr>
+  <section class="about">
+    <h2>About</h2>
+    <ul>
+      <li>Planetary Facts</li><br>
+      <li>Gallery</li><br>
+      <li>World Records</li><br>
+      <li>Guide</li><br>
+    </ul>
+  </section>
+
+   <hr>
+   <section class="footer">
+    <footer>
+     <p>©2026 Abidemi Jeremiah</p>
+     Designed by Amaka All rights reserved
+     <br><br>
+     <a href="#">Privacy & Policy</a> <a href="#">Terms & Condition</a>
+    </footer>
+   </section>
+ </main>
+</body>
+</html>
